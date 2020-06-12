@@ -8,4 +8,4 @@
 ```
 #include "email-client/email.h"
 ```
-После чего вы сможете пользоваться API
+После чего вы сможете пользоваться [API](https://github.com/imnetcat/email-client/wiki/Docs)
