@@ -9,3 +9,6 @@
 #include "email-client/email.h"
 ```
 После чего вы сможете пользоваться [API](https://github.com/imnetcat/email-client/wiki/Docs)
+
+* Ремарка: компилировать стоит с помощью MVSC++17 или выше
+* Ремарка: Убедитесь что библиотеки и файлы заголовков OpenSSL находятся в необходимых путях ([здесь](https://github.com/imnetcat/email-client/blob/master/openssl.h))
