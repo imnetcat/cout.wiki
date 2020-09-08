@@ -1,12 +1,12 @@
 1. Для начала вам понадобится библиотека [OpenSSL](https://www.openssl.org/) под вашу платформу, а так же файлы заголовков для неё. За подробными инструкциями рекомендую обратится к официальному сайту OpenSSL
-Необходимые файлы из этой библиотеки можно увидеть [здесь](https://github.com/imnetcat/email-client/blob/master/openssl.h)
+Необходимые файлы из этой библиотеки можно увидеть [здесь](https://github.com/imnetcat/email-client/blob/master/encryption/openssl.h)
 2. Теперь когда у вас есть все необходимые зависимости можно скопировать репозиторий
 3. Затем переместить папку "email-client" в ваш проект
 4. Готово! Можно использовать
 
 Для начала вам стоит указать необходимый заголовочный файл
 ```
-#include "email-client/email.h"
+#include "email-client/protocol/smtp/client.h"
 ```
 После чего вы сможете пользоваться [API](https://github.com/imnetcat/email-client/wiki/Docs)
 
